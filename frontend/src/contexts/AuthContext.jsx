@@ -116,7 +116,7 @@ export const AuthProvider = ({ children }) => {
     /**
      * Registers a new user. 
      * 
-     * @remarks Upon success, navigates to "/".
+     * @remarks Upon success, navigates to "/success".
      * @param {Object} userData - The data of the user to register.
      * @returns {string} - Upon failure, returns an error message.
      */
@@ -137,7 +137,7 @@ export const AuthProvider = ({ children }) => {
                 return data.message || "Registration failed";
             }
 
-            navigate("/");
+            navigate("/success");
             return null;
         } catch (error) {
             return "Network error";
